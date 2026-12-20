@@ -1,7 +1,7 @@
 {
  "timer": {
   "use": true,
-  "first": 30,
+  "first": 50,
   "next": 40
  },
  "subjects": [
